@@ -10,7 +10,8 @@ import {
   Columns2,
   FileText,
   FolderOpen,
-  Image as ImageIcon
+  Image as ImageIcon,
+  Headphones
 } from 'lucide-react';
 import type { CourseLang } from '../data/languageTemplates.ts';
 
@@ -27,6 +28,7 @@ interface HeaderProps {
   onReset: () => void;
   onOpenPdfTab?: () => void;
   onOpenImagesTab?: () => void;
+  onOpenAudioBookTab?: () => void;
   copied: boolean;
   resetNotice: boolean;
 }
@@ -44,6 +46,7 @@ export const Header: React.FC<HeaderProps> = ({
   onReset,
   onOpenPdfTab,
   onOpenImagesTab,
+  onOpenAudioBookTab,
   copied,
   resetNotice,
 }) => {
@@ -250,6 +253,19 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <ImageIcon className="w-3.5 h-3.5 text-amber-600" />
             <span>Immagini Card</span>
+          </button>
+        )}
+
+        {/* GESTISCI LIBRO & AUDIO CENTRALE */}
+        {onOpenAudioBookTab && (
+          <button
+            type="button"
+            onClick={onOpenAudioBookTab}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-violet-50 hover:bg-violet-100 text-violet-800 text-xs font-bold border border-violet-300 transition-colors shadow-xs active:scale-95"
+            title="Modifica il foglio di lettura centrale e incorpora un file audio (.mp3, .wav, .m4a)"
+          >
+            <Headphones className="w-3.5 h-3.5 text-violet-600" />
+            <span>Libro &amp; Audio</span>
           </button>
         )}
 

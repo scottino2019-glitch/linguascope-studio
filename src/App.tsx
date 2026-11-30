@@ -124,6 +124,13 @@ export default function App() {
     }
   };
 
+  const handleOpenAudioBookTab = () => {
+    setActiveTab('audio');
+    if (viewMode === 'preview') {
+      setViewMode('split');
+    }
+  };
+
   return (
     <div className={`flex flex-col h-screen w-screen overflow-hidden bg-slate-100 text-slate-900 font-sans ${isDragging ? 'cursor-col-resize select-none' : ''}`}>
       
@@ -141,6 +148,7 @@ export default function App() {
         onReset={handleReset}
         onOpenPdfTab={handleOpenPdfTab}
         onOpenImagesTab={handleOpenImagesTab}
+        onOpenAudioBookTab={handleOpenAudioBookTab}
         copied={copied}
         resetNotice={resetNotice}
       />

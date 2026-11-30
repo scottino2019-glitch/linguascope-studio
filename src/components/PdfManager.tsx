@@ -31,6 +31,7 @@ const MODAL_TARGETS = [
   { id: 'card_2', name: 'Card 2 (Approfondimento)' },
   { id: 'card_3', name: 'Card 3 (Lettura & Sintassi)' },
   { id: 'card_4', name: 'Card 4 (Calligrafia & Visual)' },
+  { id: 'card_5', name: 'Card 5 (Libro & Audio Centrale)' },
   { id: 'video_3', name: 'Video 3 (Trascrizione / PDF Lezione)' },
   { id: 'video_1', name: 'Video 1 (Vocaboli Essenziali)' },
   { id: 'video_2', name: 'Video 2 (Nuove Parole)' },

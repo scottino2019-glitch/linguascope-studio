@@ -168,6 +168,47 @@ const ORIENTALI_HTML = `<!-- ===================================================
           </div>
         </div>
       </div>
+
+      <!-- CARD 5: LIBRO & FOGLIO DI LETTURA CON AUDIO INCORPORATO -->
+      <div class="card-audio-book" id="audioBookCard" data-lang="ja-JP">
+        <div class="cab-top">
+          <span class="cab-badge">📖 Foglio di Lettura · Audio</span>
+          <div class="cab-status" id="cabStatusPill">
+            <span class="cab-status-dot" id="cabStatusDot"></span>
+            <span id="cabAudioStatusText">Voce Automatica</span>
+          </div>
+        </div>
+
+        <div class="cab-book-sheet">
+          <span class="cab-page-num">Foglio 01</span>
+          <div class="cab-sheet-eyebrow">Lettura Guidata · Kanji &amp; Kana</div>
+          <h3 class="cab-sheet-title" id="cabSheetTitle">Una Mattina a Kyoto (京都の朝)</h3>
+          <div class="cab-sheet-text" id="cabSheetText">今朝、静かな庭でお茶を飲みながら、日本語の本を読みました。新しい漢字を少しずつ覚えるのが楽しいです。</div>
+          <p class="cab-sheet-trans" id="cabSheetTrans">&ldquo;Stamattina, bevendo il tè nel giardino silenzioso, ho letto un libro in giapponese. È piacevole imparare nuovi Kanji un po&apos; alla volta.&rdquo;</p>
+        </div>
+
+        <div class="cab-audio-dock">
+          <audio id="cabAudioElement" preload="metadata">
+            <source id="cabAudioSource" src="" />
+          </audio>
+          <div class="cab-audio-controls">
+            <button type="button" id="cabPlayBtn" class="cab-play-btn" aria-label="Ascolta il testo">▶</button>
+            <div class="cab-track-meta">
+              <div class="cab-track-row">
+                <span class="cab-track-name" id="cabAudioFileName">Lettura vocale automatica del testo</span>
+                <span class="cab-time" id="cabTimeDisplay">0:00 / 0:00</span>
+              </div>
+              <input type="range" id="cabSeekBar" class="cab-seek-bar" min="0" max="100" value="0" />
+            </div>
+            <button type="button" id="cabSpeedBtn" class="cab-speed-btn" title="Cambia velocità di ascolto">1x</button>
+          </div>
+        </div>
+
+        <div class="cab-footer">
+          <span>🎧 Ascolta e leggi insieme</span>
+          <button type="button" class="cab-btn" onclick="mostraScheda('card_5')">Apri Modale Libro →</button>
+        </div>
+      </div>
     </div>
 
     <!-- COLONNA DESTRA: CARD 3 & CARD 4 -->
@@ -442,6 +483,47 @@ const SLAVE_HTML = `<!-- ====================================================
           </div>
         </div>
       </div>
+
+      <!-- CARD 5: LIBRO & FOGLIO DI LETTURA CON AUDIO INCORPORATO -->
+      <div class="card-audio-book" id="audioBookCard" data-lang="ru-RU">
+        <div class="cab-top">
+          <span class="cab-badge">📖 Foglio di Lettura · Audio</span>
+          <div class="cab-status" id="cabStatusPill">
+            <span class="cab-status-dot" id="cabStatusDot"></span>
+            <span id="cabAudioStatusText">Voce Automatica</span>
+          </div>
+        </div>
+
+        <div class="cab-book-sheet">
+          <span class="cab-page-num">Foglio 01</span>
+          <div class="cab-sheet-eyebrow">Prosa Breve · Accento e Pronuncia</div>
+          <h3 class="cab-sheet-title" id="cabSheetTitle">Утро в библиотеке (Mattina in biblioteca)</h3>
+          <div class="cab-sheet-text" id="cabSheetText">Сегодня утром я открыл новую книгу на русском языке и внимательно прочитал первую страницу вслух.</div>
+          <p class="cab-sheet-trans" id="cabSheetTrans">&ldquo;Stamattina ho aperto un nuovo libro in lingua russa e ho letto attentamente ad alta voce la prima pagina.&rdquo;</p>
+        </div>
+
+        <div class="cab-audio-dock">
+          <audio id="cabAudioElement" preload="metadata">
+            <source id="cabAudioSource" src="" />
+          </audio>
+          <div class="cab-audio-controls">
+            <button type="button" id="cabPlayBtn" class="cab-play-btn" aria-label="Ascolta il testo">▶</button>
+            <div class="cab-track-meta">
+              <div class="cab-track-row">
+                <span class="cab-track-name" id="cabAudioFileName">Lettura vocale automatica del testo</span>
+                <span class="cab-time" id="cabTimeDisplay">0:00 / 0:00</span>
+              </div>
+              <input type="range" id="cabSeekBar" class="cab-seek-bar" min="0" max="100" value="0" />
+            </div>
+            <button type="button" id="cabSpeedBtn" class="cab-speed-btn" title="Cambia velocità di ascolto">1x</button>
+          </div>
+        </div>
+
+        <div class="cab-footer">
+          <span>🎧 Ascolta e leggi insieme</span>
+          <button type="button" class="cab-btn" onclick="mostraScheda('card_5')">Apri Modale Libro →</button>
+        </div>
+      </div>
     </div>
 
     <!-- COLONNA DESTRA -->
@@ -714,6 +796,47 @@ const OCCIDENTALI_HTML = `<!-- =================================================
           </div>
         </div>
       </div>
+
+      <!-- CARD 5: LIBRO & FOGLIO DI LETTURA CON AUDIO INCORPORATO -->
+      <div class="card-audio-book" id="audioBookCard" data-lang="it-IT">
+        <div class="cab-top">
+          <span class="cab-badge">📖 Foglio di Lettura · Audio</span>
+          <div class="cab-status" id="cabStatusPill">
+            <span class="cab-status-dot" id="cabStatusDot"></span>
+            <span id="cabAudioStatusText">Voce Automatica</span>
+          </div>
+        </div>
+
+        <div class="cab-book-sheet">
+          <span class="cab-page-num">Foglio 01</span>
+          <div class="cab-sheet-eyebrow">Pagina Scelta · Lettura Espressiva</div>
+          <h3 class="cab-sheet-title" id="cabSheetTitle">L&apos;Arte della Lettura e della Sintassi</h3>
+          <div class="cab-sheet-text" id="cabSheetText">Sebbene il tempo scorra veloce, aprire un libro e ascoltarne il ritmo ci permette di cogliere ogni sfumatura della lingua italiana.</div>
+          <p class="cab-sheet-trans" id="cabSheetTrans">&ldquo;Nota grammaticale: osserva il congiuntivo concessivo (sebbene scorra) e l&apos;equilibrio della frase principale.&rdquo;</p>
+        </div>
+
+        <div class="cab-audio-dock">
+          <audio id="cabAudioElement" preload="metadata">
+            <source id="cabAudioSource" src="" />
+          </audio>
+          <div class="cab-audio-controls">
+            <button type="button" id="cabPlayBtn" class="cab-play-btn" aria-label="Ascolta il testo">▶</button>
+            <div class="cab-track-meta">
+              <div class="cab-track-row">
+                <span class="cab-track-name" id="cabAudioFileName">Lettura vocale automatica del testo</span>
+                <span class="cab-time" id="cabTimeDisplay">0:00 / 0:00</span>
+              </div>
+              <input type="range" id="cabSeekBar" class="cab-seek-bar" min="0" max="100" value="0" />
+            </div>
+            <button type="button" id="cabSpeedBtn" class="cab-speed-btn" title="Cambia velocità di ascolto">1x</button>
+          </div>
+        </div>
+
+        <div class="cab-footer">
+          <span>🎧 Ascolta e leggi insieme</span>
+          <button type="button" class="cab-btn" onclick="mostraScheda('card_5')">Apri Modale Libro →</button>
+        </div>
+      </div>
     </div>
 
     <!-- COLONNA DESTRA -->
@@ -982,6 +1105,47 @@ const CINESE_HTML = `<!-- ====================================================
             <h4>Trascrizione video</h4>
             <p>Trascrizione completa con Hanzi, Pinyin e traduzione. Clicca per aprire.</p>
           </div>
+        </div>
+      </div>
+
+      <!-- CARD 5: LIBRO & FOGLIO DI LETTURA CON AUDIO INCORPORATO -->
+      <div class="card-audio-book" id="audioBookCard" data-lang="zh-CN">
+        <div class="cab-top">
+          <span class="cab-badge">📖 Foglio di Lettura · Audio</span>
+          <div class="cab-status" id="cabStatusPill">
+            <span class="cab-status-dot" id="cabStatusDot"></span>
+            <span id="cabAudioStatusText">Voce Automatica</span>
+          </div>
+        </div>
+
+        <div class="cab-book-sheet">
+          <span class="cab-page-num">Foglio 01</span>
+          <div class="cab-sheet-eyebrow">短文朗读 · Lettura con Audio</div>
+          <h3 class="cab-sheet-title" id="cabSheetTitle">清晨的书店 (La libreria del mattino)</h3>
+          <div class="cab-sheet-text" id="cabSheetText">今天早上我去书店买了一本中文书。每天听录音和朗读课文，我的发音越来越自然了。</div>
+          <p class="cab-sheet-trans" id="cabSheetTrans">&ldquo;Stamattina sono andato in libreria a comprare un libro di cinese. Ascoltando l&apos;audio e leggendo ogni giorno, la mia pronuncia diventa sempre più naturale.&rdquo;</p>
+        </div>
+
+        <div class="cab-audio-dock">
+          <audio id="cabAudioElement" preload="metadata">
+            <source id="cabAudioSource" src="" />
+          </audio>
+          <div class="cab-audio-controls">
+            <button type="button" id="cabPlayBtn" class="cab-play-btn" aria-label="Ascolta il testo">▶</button>
+            <div class="cab-track-meta">
+              <div class="cab-track-row">
+                <span class="cab-track-name" id="cabAudioFileName">Lettura vocale automatica del testo</span>
+                <span class="cab-time" id="cabTimeDisplay">0:00 / 0:00</span>
+              </div>
+              <input type="range" id="cabSeekBar" class="cab-seek-bar" min="0" max="100" value="0" />
+            </div>
+            <button type="button" id="cabSpeedBtn" class="cab-speed-btn" title="Cambia velocità di ascolto">1x</button>
+          </div>
+        </div>
+
+        <div class="cab-footer">
+          <span>🎧 Ascolta e leggi insieme</span>
+          <button type="button" class="cab-btn" onclick="mostraScheda('card_5')">Apri Modale Libro →</button>
         </div>
       </div>
     </div>
@@ -1254,6 +1418,47 @@ const COREANO_HTML = `<!-- ====================================================
           </div>
         </div>
       </div>
+
+      <!-- CARD 5: LIBRO & FOGLIO DI LETTURA CON AUDIO INCORPORATO -->
+      <div class="card-audio-book" id="audioBookCard" data-lang="ko-KR">
+        <div class="cab-top">
+          <span class="cab-badge">📖 Foglio di Lettura · Audio</span>
+          <div class="cab-status" id="cabStatusPill">
+            <span class="cab-status-dot" id="cabStatusDot"></span>
+            <span id="cabAudioStatusText">Voce Automatica</span>
+          </div>
+        </div>
+
+        <div class="cab-book-sheet">
+          <span class="cab-page-num">Foglio 01</span>
+          <div class="cab-sheet-eyebrow">짧은 읽기 · Lettura con Audio</div>
+          <h3 class="cab-sheet-title" id="cabSheetTitle">도서관의 아침 (Mattina in biblioteca)</h3>
+          <div class="cab-sheet-text" id="cabSheetText">오늘 아침에 도서관에서 한국어 책을 읽었어요. 오디오를 들으면서 따라 읽으면 발음이 훨씬 좋아져요.</div>
+          <p class="cab-sheet-trans" id="cabSheetTrans">&ldquo;Stamattina ho letto un libro di coreano in biblioteca. Se ripeti mentre ascolti l&apos;audio, la pronuncia migliora molto.&rdquo;</p>
+        </div>
+
+        <div class="cab-audio-dock">
+          <audio id="cabAudioElement" preload="metadata">
+            <source id="cabAudioSource" src="" />
+          </audio>
+          <div class="cab-audio-controls">
+            <button type="button" id="cabPlayBtn" class="cab-play-btn" aria-label="Ascolta il testo">▶</button>
+            <div class="cab-track-meta">
+              <div class="cab-track-row">
+                <span class="cab-track-name" id="cabAudioFileName">Lettura vocale automatica del testo</span>
+                <span class="cab-time" id="cabTimeDisplay">0:00 / 0:00</span>
+              </div>
+              <input type="range" id="cabSeekBar" class="cab-seek-bar" min="0" max="100" value="0" />
+            </div>
+            <button type="button" id="cabSpeedBtn" class="cab-speed-btn" title="Cambia velocità di ascolto">1x</button>
+          </div>
+        </div>
+
+        <div class="cab-footer">
+          <span>🎧 Ascolta e leggi insieme</span>
+          <button type="button" class="cab-btn" onclick="mostraScheda('card_5')">Apri Modale Libro →</button>
+        </div>
+      </div>
     </div>
 
     <!-- COLONNA DESTRA -->
@@ -1500,6 +1705,9 @@ h1, h2, h3, .header-title, .video-heading, .modal-window-title {
   flex: 2 1 450px;
   max-width: 660px;
   min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 /* VIDEO CENTRALE */
@@ -2228,6 +2436,233 @@ h1, h2, h3, .header-title, .video-heading, .modal-window-title {
 }
 
 /* ========================================================
+   CARD 5: FOGLIO DI LETTURA / LIBRO CON AUDIO INCORPORATO
+   ======================================================== */
+.card-audio-book {
+  width: 100%;
+  border-radius: 28px;
+  padding: 20px;
+  background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 52%, #db2777 100%);
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.32);
+}
+
+.cab-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.cab-badge {
+  padding: 4px 11px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.25);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cab-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cab-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #fde047;
+}
+
+.cab-status-dot.playing {
+  background: #6ee7b7;
+  animation: crmPulse 1s infinite;
+}
+
+.cab-book-sheet {
+  position: relative;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.14) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-left: 6px solid #fde047;
+  border-radius: 18px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.cab-page-num {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(0, 0, 0, 0.22);
+  padding: 2px 8px;
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.cab-sheet-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fef08a;
+  margin-bottom: 4px;
+  padding-right: 70px;
+}
+
+.cab-sheet-title {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 800;
+  color: #ffffff;
+  padding-right: 70px;
+}
+
+.cab-sheet-text {
+  margin: 0 0 9px;
+  font-size: 15.5px;
+  line-height: 1.7;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgba(15, 23, 42, 0.2);
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cab-sheet-trans {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.94);
+  font-style: italic;
+}
+
+.cab-audio-dock {
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
+  padding: 11px 14px;
+  margin-bottom: 12px;
+}
+
+.cab-audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cab-play-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  color: #6d28d9;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.cab-play-btn:hover {
+  transform: scale(1.07);
+  background: #fef08a;
+}
+
+.cab-track-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.cab-track-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.cab-track-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.cab-time {
+  font-variant-numeric: tabular-nums;
+  color: #fef08a;
+  flex-shrink: 0;
+}
+
+.cab-seek-bar {
+  width: 100%;
+  accent-color: #fde047;
+  cursor: pointer;
+  height: 5px;
+  display: block;
+}
+
+.cab-speed-btn {
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.cab-speed-btn:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.cab-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.cab-btn {
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #6d28d9;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.cab-btn:hover {
+  transform: scale(1.04);
+}
+
+/* ========================================================
    MODALE OVERLAY (100% VISIBILE, CENTRATO E ROBUSTO)
    ======================================================== */
 .modal-overlay {
@@ -2810,6 +3245,141 @@ const ROBUST_JS = `// ========================================================
   });
 })();
 
+// 4B. GESTIONE CARD LIBRO & AUDIO INCORPORATO (CARD 5)
+(function() {
+  const card = document.getElementById("audioBookCard");
+  if (!card) return;
+
+  const audioEl = document.getElementById("cabAudioElement");
+  const sourceEl = document.getElementById("cabAudioSource");
+  const playBtn = document.getElementById("cabPlayBtn");
+  const seekBar = document.getElementById("cabSeekBar");
+  const timeDisplay = document.getElementById("cabTimeDisplay");
+  const speedBtn = document.getElementById("cabSpeedBtn");
+  const statusText = document.getElementById("cabAudioStatusText");
+  const statusDot = document.getElementById("cabStatusDot");
+  const sheetText = document.getElementById("cabSheetText");
+
+  const speeds = [1, 0.8, 1.2];
+  let speedIdx = 0;
+  let isSpeaking = false;
+
+  function formatTime(sec) {
+    if (!isFinite(sec) || sec < 0) return "0:00";
+    const m = Math.floor(sec / 60);
+    const s = Math.floor(sec % 60);
+    return m + ":" + (s < 10 ? "0" : "") + s;
+  }
+
+  function hasAttachedAudio() {
+    const srcAttr = audioEl ? (audioEl.getAttribute("src") || "") : "";
+    const childSrc = sourceEl ? (sourceEl.getAttribute("src") || "") : "";
+    return Boolean((srcAttr && srcAttr.trim()) || (childSrc && childSrc.trim()));
+  }
+
+  function setPlayingUI(playing, label) {
+    if (playBtn) playBtn.textContent = playing ? "❚❚" : "▶";
+    if (statusDot) statusDot.classList.toggle("playing", playing);
+    if (statusText && label) statusText.textContent = label;
+  }
+
+  if (audioEl) {
+    audioEl.addEventListener("loadedmetadata", () => {
+      if (timeDisplay) timeDisplay.textContent = formatTime(0) + " / " + formatTime(audioEl.duration);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if (audioEl.duration && seekBar) {
+        seekBar.value = String((audioEl.currentTime / audioEl.duration) * 100);
+      }
+      if (timeDisplay) {
+        timeDisplay.textContent = formatTime(audioEl.currentTime) + " / " + formatTime(audioEl.duration);
+      }
+    });
+    audioEl.addEventListener("ended", () => {
+      setPlayingUI(false, "Audio Completato");
+      if (seekBar) seekBar.value = "0";
+    });
+  }
+
+  if (seekBar && audioEl) {
+    seekBar.addEventListener("input", () => {
+      if (hasAttachedAudio() && audioEl.duration) {
+        audioEl.currentTime = (parseFloat(seekBar.value) / 100) * audioEl.duration;
+      }
+    });
+  }
+
+  if (speedBtn) {
+    speedBtn.addEventListener("click", () => {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      const rate = speeds[speedIdx];
+      speedBtn.textContent = rate + "x";
+      if (audioEl) audioEl.playbackRate = rate;
+    });
+  }
+
+  if (playBtn) {
+    playBtn.addEventListener("click", () => {
+      if (hasAttachedAudio() && audioEl) {
+        if (!audioEl.src && sourceEl && sourceEl.getAttribute("src")) {
+          audioEl.src = sourceEl.getAttribute("src");
+        }
+        if (audioEl.paused) {
+          audioEl.playbackRate = speeds[speedIdx];
+          audioEl.play().then(() => {
+            setPlayingUI(true, "In Riproduzione");
+          }).catch(() => {
+            setPlayingUI(false, "Errore Audio");
+          });
+        } else {
+          audioEl.pause();
+          setPlayingUI(false, "In Pausa");
+        }
+        return;
+      }
+
+      // Fallback automatico: Sintesi Vocale del testo inserito nel foglio
+      if (!("speechSynthesis" in window)) {
+        if (statusText) statusText.textContent = "Allega un file MP3";
+        return;
+      }
+
+      if (isSpeaking) {
+        window.speechSynthesis.cancel();
+        isSpeaking = false;
+        setPlayingUI(false, "Voce Automatica");
+        if (seekBar) seekBar.value = "0";
+        return;
+      }
+
+      const textToRead = sheetText ? sheetText.textContent.trim() : "";
+      if (!textToRead) return;
+
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(textToRead);
+      utter.lang = card.getAttribute("data-lang") || "it-IT";
+      utter.rate = speeds[speedIdx];
+
+      utter.onstart = () => {
+        isSpeaking = true;
+        setPlayingUI(true, "Lettura Vocale...");
+        if (seekBar) seekBar.value = "35";
+      };
+      utter.onend = () => {
+        isSpeaking = false;
+        setPlayingUI(false, "Voce Automatica");
+        if (seekBar) seekBar.value = "0";
+      };
+      utter.onerror = () => {
+        isSpeaking = false;
+        setPlayingUI(false, "Voce Automatica");
+      };
+
+      window.speechSynthesis.speak(utter);
+    });
+  }
+})();
+
 // ========================================================
 // 5. GESTIONE MODALE SCHEDA LEZIONE (100% VISIBILE E FUNZIONANTE)
 // ========================================================
@@ -2884,6 +3454,13 @@ const CONTENUTI_SCHEDE = {
     tag: "Card 4",
     titolo: "Modale Card 4",
     html: "<p>Contenuto didattico della Card 4. Visual story, calligrafia e ordine dei tratti.</p><div class='modal-download-box'><div class='modal-download-info'><span class='modal-download-title'>Materiale Calligrafico Card 4</span><span class='modal-download-desc'>File scaricabile per questa lezione (HTML o PDF)</span></div><button type='button' data-modal='card_4' data-filename='scheda-card-4.html' onclick='scaricaFileModale(this.dataset.modal, this.dataset.filename)' class='modal-download-btn'>📥 Scarica Scheda</button></div>"
+  },
+
+  // 7. CARD 5 (LIBRO & AUDIO CENTRALE)
+  card_5: {
+    tag: "Card 5 · Libro & Audio",
+    titolo: "Foglio di Lettura & Audio",
+    html: "<p>Foglio di lettura centrale con traccia audio incorporata. Puoi allegare un file audio (.mp3/.wav) dalla scheda <strong>🎧 Libro &amp; Audio</strong> oppure usare la lettura vocale automatica del testo.</p><div class='modal-download-box'><div class='modal-download-info'><span class='modal-download-title'>Testo Completo &amp; Esercizi di Ascolto</span><span class='modal-download-desc'>File scaricabile per questa lettura (HTML o PDF)</span></div><button type='button' data-modal='card_5' data-filename='scheda-libro-audio.html' onclick='scaricaFileModale(this.dataset.modal, this.dataset.filename)' class='modal-download-btn'>📥 Scarica Scheda</button></div>"
   }
 };
 
@@ -2915,6 +3492,7 @@ function mostraScheda(chiave) {
   if (norm === "card2" || norm === "card_2_1" || norm === "card_2_2" || norm === "card_2_3" || norm === "sistemi" || norm === "casi" || norm === "modi") norm = "card_2";
   if (norm === "card3" || norm === "card_3_1" || norm === "card_3_2" || norm === "card_3_3" || norm === "grammatica" || norm === "verbi" || norm === "subordinate") norm = "card_3";
   if (norm === "card4" || norm === "card_4_1" || norm === "card_4_2" || norm === "card_4_3" || norm === "calligrafia" || norm === "corsivo" || norm === "calligrafia_ita") norm = "card_4";
+  if (norm === "card5" || norm === "card_5_1" || norm === "libro" || norm === "audio" || norm === "foglio") norm = "card_5";
   if (norm === "regola1" || norm === "regola_1") norm = "video_1";
   if (norm === "regola2" || norm === "regola_2") norm = "video_2";
   if (norm === "regola3" || norm === "regola_3") norm = "video_3";

@@ -11,14 +11,16 @@ import {
   WrapText,
   FileText,
   FolderOpen,
-  Image as ImageIcon
+  Image as ImageIcon,
+  Headphones
 } from 'lucide-react';
 import { FontManager } from './FontManager.tsx';
 import { PdfManager } from './PdfManager.tsx';
 import { ImageManager } from './ImageManager.tsx';
+import { AudioBookManager } from './AudioBookManager.tsx';
 import type { CourseLang } from '../data/languageTemplates.ts';
 
-export type EditorTab = 'html' | 'css' | 'js' | 'full' | 'fonts' | 'images' | 'pdf';
+export type EditorTab = 'html' | 'css' | 'js' | 'full' | 'fonts' | 'images' | 'audio' | 'pdf';
 
 interface CodeEditorProps {
   activeTab: EditorTab;
@@ -164,7 +166,21 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
             <span>🖼️ Immagini Card</span>
           </button>
 
-          {/* TAB 7: GESTIONE FILE MODALI (PDF & HTML) */}
+          {/* TAB 7: LIBRO & AUDIO CENTRALE */}
+          <button
+            type="button"
+            onClick={() => setActiveTab('audio')}
+            className={`flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+              activeTab === 'audio'
+                ? 'bg-violet-600 text-white shadow-md font-bold'
+                : 'text-violet-400 hover:text-white hover:bg-slate-800'
+            }`}
+          >
+            <Headphones className="w-3.5 h-3.5" />
+            <span>🎧 Libro &amp; Audio</span>
+          </button>
+
+          {/* TAB 8: GESTIONE FILE MODALI (PDF & HTML) */}
           <button
             type="button"
             onClick={() => setActiveTab('pdf')}
@@ -180,7 +196,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
         </div>
 
         {/* CONTROLLI EDITING (DISPONIBILI NELLE SCHEDE DI CODICE) */}
-        {activeTab !== 'fonts' && activeTab !== 'images' && activeTab !== 'pdf' && (
+        {activeTab !== 'fonts' && activeTab !== 'images' && activeTab !== 'audio' && activeTab !== 'pdf' && (
           <div className="flex items-center gap-2 shrink-0">
             <div className="flex items-center bg-slate-900 px-2 py-1 rounded-xl border border-slate-700 text-xs">
               <span className="text-[11px] font-bold text-slate-400 mr-1.5">Font:</span>
@@ -241,6 +257,12 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
           setHtml={setHtml}
           currentLang={currentLang}
         />
+      ) : activeTab === 'audio' ? (
+        <AudioBookManager
+          html={html}
+          setHtml={setHtml}
+          currentLang={currentLang}
+        />
       ) : activeTab === 'fonts' ? (
         <FontManager
           css={css}
@@ -285,6 +307,8 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
             ? 'Gestione File Modali (PDF & HTML Incorporati Senza Cartelle Esterne)'
             : activeTab === 'images'
             ? 'Gestione Immagini Card 1, 2, 3 e 4 (File Locali o Link URL)'
+            : activeTab === 'audio'
+            ? 'Gestione Card Centrale Libro & File Audio Incorporato (.mp3, .wav, .m4a)'
             : activeTab === 'fonts'
             ? 'Tipografia & Google Fonts'
             : `${lines.length} righe · Modifica libera`}
